@@ -1,0 +1,5 @@
+role,candidate,historical_holdout_auc
+v2_champ,v2_champ,0.9503799884420296
+selected,v3_plus_v2champ_w35,0.9508092487079375
+best_oof,v3_plus_v2champ_w35,0.9508092487079375
+experimental,v3_plus_v2champ_w35,0.9508092487079375
