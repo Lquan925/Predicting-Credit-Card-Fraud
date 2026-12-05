@@ -1,0 +1,58 @@
+{
+  "pipeline": "artifact_boost_v2",
+  "specs": {
+    "lgb_v2_d2": {
+      "family": "lgb",
+      "rounds": 2400,
+      "max_depth": 2,
+      "num_leaves": 4,
+      "min_data_in_leaf": 300,
+      "lambda_l2": 30.0,
+      "lambda_l1": 1.0,
+      "max_bin": 1023,
+      "learning_rate": 0.025,
+      "feature_fraction": 0.55,
+      "bagging_fraction": 0.85,
+      "te_smoothing": 150.0,
+      "te_folds": 5,
+      "source_path": "C:\\UET\\Machine learning\\BTL\\original_data\\credit_card_fraud_2026.csv",
+      "seed": 20261205
+    },
+    "lgb_v2_d3": {
+      "family": "lgb",
+      "rounds": 2200,
+      "max_depth": 3,
+      "num_leaves": 7,
+      "min_data_in_leaf": 350,
+      "lambda_l2": 40.0,
+      "lambda_l1": 2.0,
+      "max_bin": 1023,
+      "learning_rate": 0.025,
+      "feature_fraction": 0.55,
+      "bagging_fraction": 0.85,
+      "te_smoothing": 150.0,
+      "te_folds": 5,
+      "source_path": "C:\\UET\\Machine learning\\BTL\\original_data\\credit_card_fraud_2026.csv",
+      "seed": 20261206
+    },
+    "xgb_v2_d3": {
+      "family": "xgb",
+      "rounds": 2000,
+      "max_depth": 3,
+      "min_child_weight": 8.0,
+      "reg_lambda": 25.0,
+      "reg_alpha": 1.0,
+      "max_bin": 1024,
+      "learning_rate": 0.025,
+      "colsample_bytree": 0.55,
+      "subsample": 0.85,
+      "te_smoothing": 150.0,
+      "te_folds": 5,
+      "source_path": "C:\\UET\\Machine learning\\BTL\\original_data\\credit_card_fraud_2026.csv",
+      "seed": 20261207
+    }
+  },
+  "threads": 4,
+  "full_seeds": 2,
+  "code_sha256": "ef3851b9bd8d9269c8b365cc1f67edb6188c1eac2faefd7bee00f6a0913eb2ed"
+}

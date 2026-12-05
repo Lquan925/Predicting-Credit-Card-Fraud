@@ -1,0 +1,5 @@
+role,candidate,historical_holdout_auc
+v1_champ,v1_champ,0.9495680445646423
+selected,bag_v2_prior_w50,0.9503799884420296
+best_oof,bag_v2_prior_w50,0.9503799884420296
+experimental,bag_v2_prior_w50,0.9503799884420296
