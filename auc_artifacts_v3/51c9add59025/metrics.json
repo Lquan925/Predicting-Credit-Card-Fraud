@@ -1,0 +1,302 @@
+{
+  "selected": "v3_plus_v2champ_w35",
+  "best_oof": "v3_plus_v2champ_w35",
+  "experimental": "v3_plus_v2champ_w35",
+  "recipes": {
+    "prior_highres": {
+      "weights": {
+        "prior_highres": 1.0
+      }
+    },
+    "v2_champ": {
+      "weights": {
+        "v2_champ": 1.0
+      }
+    },
+    "res_xgb_v3_alone": {
+      "weights": {
+        "res_xgb_v3_d3": 1.0
+      }
+    },
+    "bag_v3_standalone_alone": {
+      "weights": {
+        "xgb_v3_d2": 0.3333333333333333,
+        "xgb_v3_d3": 0.3333333333333333,
+        "lgb_v3_d2": 0.3333333333333333
+      }
+    },
+    "bag_v3_prior_w40": {
+      "weights": {
+        "prior_highres": 0.6,
+        "xgb_v3_d2": 0.13333333333333333,
+        "xgb_v3_d3": 0.13333333333333333,
+        "lgb_v3_d2": 0.13333333333333333
+      }
+    },
+    "bag_v3_prior_w50": {
+      "weights": {
+        "prior_highres": 0.5,
+        "xgb_v3_d2": 0.16666666666666666,
+        "xgb_v3_d3": 0.16666666666666666,
+        "lgb_v3_d2": 0.16666666666666666
+      }
+    },
+    "bag_v3_prior_w60": {
+      "weights": {
+        "prior_highres": 0.4,
+        "xgb_v3_d2": 0.19999999999999998,
+        "xgb_v3_d3": 0.19999999999999998,
+        "lgb_v3_d2": 0.19999999999999998
+      }
+    },
+    "v3_combo_r35_s35_p30": {
+      "weights": {
+        "res_xgb_v3_d3": 0.35,
+        "prior_highres": 0.3,
+        "xgb_v3_d2": 0.11666666666666665,
+        "xgb_v3_d3": 0.11666666666666665,
+        "lgb_v3_d2": 0.11666666666666665
+      }
+    },
+    "v3_combo_r50_s25_p25": {
+      "weights": {
+        "res_xgb_v3_d3": 0.5,
+        "prior_highres": 0.25,
+        "xgb_v3_d2": 0.08333333333333333,
+        "xgb_v3_d3": 0.08333333333333333,
+        "lgb_v3_d2": 0.08333333333333333
+      }
+    },
+    "v3_combo_r25_s45_p30": {
+      "weights": {
+        "res_xgb_v3_d3": 0.25,
+        "prior_highres": 0.3,
+        "xgb_v3_d2": 0.15,
+        "xgb_v3_d3": 0.15,
+        "lgb_v3_d2": 0.15
+      }
+    },
+    "v3_plus_v2champ_w35": {
+      "weights": {
+        "v2_champ": 0.65,
+        "res_xgb_v3_d3": 0.175,
+        "xgb_v3_d2": 0.05833333333333333,
+        "xgb_v3_d3": 0.05833333333333333,
+        "lgb_v3_d2": 0.05833333333333333
+      }
+    },
+    "v3_plus_v2champ_w50": {
+      "weights": {
+        "v2_champ": 0.5,
+        "res_xgb_v3_d3": 0.25,
+        "xgb_v3_d2": 0.08333333333333333,
+        "xgb_v3_d3": 0.08333333333333333,
+        "lgb_v3_d2": 0.08333333333333333
+      }
+    },
+    "v3_plus_v2champ_w65": {
+      "weights": {
+        "v2_champ": 0.35,
+        "res_xgb_v3_d3": 0.325,
+        "xgb_v3_d2": 0.10833333333333334,
+        "xgb_v3_d3": 0.10833333333333334,
+        "lgb_v3_d2": 0.10833333333333334
+      }
+    },
+    "nested_auc_opt": {
+      "weights": {
+        "prior_highres": 0.17681047177411616,
+        "v2_champ": 0.4186989868079191,
+        "res_xgb_v3_d3": 0.06379541956195643,
+        "xgb_v3_d2": 0.1654257292895477,
+        "xgb_v3_d3": 0.03489385603758844,
+        "lgb_v3_d2": 0.14037553652887216
+      }
+    }
+  },
+  "selection": [
+    {
+      "name": "prior_highres",
+      "oof_auc": 0.9474884269138345,
+      "gain_vs_v2_champ": -0.0010017288298578286,
+      "wins_vs_v2": 0,
+      "eligible": false,
+      "fold_1_auc": 0.9460474407026351,
+      "fold_2_auc": 0.9468692416892378,
+      "fold_3_auc": 0.9495961624556963
+    },
+    {
+      "name": "v2_champ",
+      "oof_auc": 0.9484901557436923,
+      "gain_vs_v2_champ": 0.0,
+      "wins_vs_v2": 0,
+      "eligible": false,
+      "fold_1_auc": 0.9474698034218373,
+      "fold_2_auc": 0.9481149087623486,
+      "fold_3_auc": 0.9499659584788864
+    },
+    {
+      "name": "res_xgb_v3_alone",
+      "oof_auc": 0.9475749185832754,
+      "gain_vs_v2_champ": -0.0009152371604169707,
+      "wins_vs_v2": 0,
+      "eligible": false,
+      "fold_1_auc": 0.9463751752402397,
+      "fold_2_auc": 0.9478100936528701,
+      "fold_3_auc": 0.9487595089385271
+    },
+    {
+      "name": "bag_v3_standalone_alone",
+      "oof_auc": 0.9477846796723844,
+      "gain_vs_v2_champ": -0.0007054760713078867,
+      "wins_vs_v2": 0,
+      "eligible": false,
+      "fold_1_auc": 0.946909095484332,
+      "fold_2_auc": 0.9475740088601944,
+      "fold_3_auc": 0.9489177075293693
+    },
+    {
+      "name": "bag_v3_prior_w40",
+      "oof_auc": 0.9485262234282524,
+      "gain_vs_v2_champ": 3.6067684560103785e-05,
+      "wins_vs_v2": 1,
+      "eligible": false,
+      "fold_1_auc": 0.9472942404625537,
+      "fold_2_auc": 0.9480397389112859,
+      "fold_3_auc": 0.9502788317460573
+    },
+    {
+      "name": "bag_v3_prior_w50",
+      "oof_auc": 0.9485972336851165,
+      "gain_vs_v2_champ": 0.00010707794142417182,
+      "wins_vs_v2": 2,
+      "eligible": true,
+      "fold_1_auc": 0.9474233685066322,
+      "fold_2_auc": 0.9481485065603971,
+      "fold_3_auc": 0.9502527572258195
+    },
+    {
+      "name": "bag_v3_prior_w60",
+      "oof_auc": 0.9485914527484158,
+      "gain_vs_v2_champ": 0.00010129700472349956,
+      "wins_vs_v2": 3,
+      "eligible": true,
+      "fold_1_auc": 0.9474750473422444,
+      "fold_2_auc": 0.9481847315625694,
+      "fold_3_auc": 0.9501497351655012
+    },
+    {
+      "name": "v3_combo_r35_s35_p30",
+      "oof_auc": 0.94851938846355,
+      "gain_vs_v2_champ": 2.9232719857663625e-05,
+      "wins_vs_v2": 2,
+      "eligible": false,
+      "fold_1_auc": 0.9473497228884347,
+      "fold_2_auc": 0.9482751629699904,
+      "fold_3_auc": 0.9500114984316756
+    },
+    {
+      "name": "v3_combo_r50_s25_p25",
+      "oof_auc": 0.948383970045614,
+      "gain_vs_v2_champ": -0.00010618569807829825,
+      "wins_vs_v2": 1,
+      "eligible": false,
+      "fold_1_auc": 0.9471937389799778,
+      "fold_2_auc": 0.9482297576111586,
+      "fold_3_auc": 0.9498331771702578
+    },
+    {
+      "name": "v3_combo_r25_s45_p30",
+      "oof_auc": 0.9485739366947213,
+      "gain_vs_v2_champ": 8.378095102901106e-05,
+      "wins_vs_v2": 2,
+      "eligible": true,
+      "fold_1_auc": 0.9474364433481808,
+      "fold_2_auc": 0.9482858850392495,
+      "fold_3_auc": 0.9500602196961779
+    },
+    {
+      "name": "v3_plus_v2champ_w35",
+      "oof_auc": 0.9486159053434937,
+      "gain_vs_v2_champ": 0.00012574959980138356,
+      "wins_vs_v2": 3,
+      "eligible": true,
+      "fold_1_auc": 0.947595148851329,
+      "fold_2_auc": 0.9483448232086786,
+      "fold_3_auc": 0.9499906957994204
+    },
+    {
+      "name": "v3_plus_v2champ_w50",
+      "oof_auc": 0.9485973987714997,
+      "gain_vs_v2_champ": 0.00010724302780740214,
+      "wins_vs_v2": 2,
+      "eligible": true,
+      "fold_1_auc": 0.9475765049663082,
+      "fold_2_auc": 0.948371000859351,
+      "fold_3_auc": 0.9499294940043488
+    },
+    {
+      "name": "v3_plus_v2champ_w65",
+      "oof_auc": 0.9485373422874891,
+      "gain_vs_v2_champ": 4.718654379676224e-05,
+      "wins_vs_v2": 2,
+      "eligible": false,
+      "fold_1_auc": 0.9475148119906918,
+      "fold_2_auc": 0.9483569419087393,
+      "fold_3_auc": 0.9498266484893506
+    },
+    {
+      "name": "nested_auc_opt",
+      "oof_auc": 0.9485877788966226,
+      "gain_vs_v2_champ": 9.762315293027068e-05,
+      "wins_vs_v2": 3,
+      "eligible": true,
+      "fold_1_auc": 0.9475605791800317,
+      "fold_2_auc": 0.9482389152441628,
+      "fold_3_auc": 0.9499933527190932
+    }
+  ],
+  "holdout": [
+    {
+      "role": "v2_champ",
+      "candidate": "v2_champ",
+      "historical_holdout_auc": 0.9503799884420296
+    },
+    {
+      "role": "selected",
+      "candidate": "v3_plus_v2champ_w35",
+      "historical_holdout_auc": 0.9508092487079375
+    },
+    {
+      "role": "best_oof",
+      "candidate": "v3_plus_v2champ_w35",
+      "historical_holdout_auc": 0.9508092487079375
+    },
+    {
+      "role": "experimental",
+      "candidate": "v3_plus_v2champ_w35",
+      "historical_holdout_auc": 0.9508092487079375
+    }
+  ],
+  "outputs": {
+    "selected": {
+      "path": "auc_artifacts_v3\\51c9add59025\\submission_selected.csv",
+      "candidate": "v3_plus_v2champ_w35",
+      "rows": 299984,
+      "sha256": "c5061de847b4b47a300ee684f841449db37cde58e0ca5a33165fbbef5e617bb0"
+    },
+    "best_oof": {
+      "path": "auc_artifacts_v3\\51c9add59025\\submission_best_oof.csv",
+      "candidate": "v3_plus_v2champ_w35",
+      "rows": 299984,
+      "sha256": "c5061de847b4b47a300ee684f841449db37cde58e0ca5a33165fbbef5e617bb0"
+    },
+    "experimental": {
+      "path": "auc_artifacts_v3\\51c9add59025\\submission_experimental.csv",
+      "candidate": "v3_plus_v2champ_w35",
+      "rows": 299984,
+      "sha256": "c5061de847b4b47a300ee684f841449db37cde58e0ca5a33165fbbef5e617bb0"
+    }
+  },
+  "root_copy": "submission_artifacts_v3.csv"
+}
