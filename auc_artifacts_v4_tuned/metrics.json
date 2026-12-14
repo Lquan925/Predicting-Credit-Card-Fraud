@@ -1,0 +1,431 @@
+{
+  "metric": "roc_auc",
+  "split": {
+    "seed": 42,
+    "development_rows": 559968,
+    "holdout_rows": 139992,
+    "folds": 3
+  },
+  "source": "original_fraud_2026.zip",
+  "device": "cuda",
+  "selected": {
+    "name": "all_cutoff",
+    "oof_auc": 0.9495923402203774,
+    "fold_auc": [
+      0.9508461435273287,
+      0.9504112687039126,
+      0.9475733411343292
+    ],
+    "weights": {
+      "lgb_stumps_3000": 0.14285714285714285,
+      "lgb_weighted_1500": 0.14285714285714285,
+      "xgb_shallow_1300": 0.14285714285714285,
+      "xgb_weighted_1300": 0.14285714285714285,
+      "xgb_source_1300": 0.14285714285714285,
+      "xgb_source_weighted_1600": 0.14285714285714285,
+      "xgb_source_interactions_700": 0.14285714285714285
+    },
+    "low_risk_cutoff": true
+  },
+  "ranking": [
+    {
+      "name": "all_cutoff",
+      "oof_auc": 0.9495923402203774,
+      "fold_auc": [
+        0.9508461435273287,
+        0.9504112687039126,
+        0.9475733411343292
+      ],
+      "weights": {
+        "lgb_stumps_3000": 0.14285714285714285,
+        "lgb_weighted_1500": 0.14285714285714285,
+        "xgb_shallow_1300": 0.14285714285714285,
+        "xgb_weighted_1300": 0.14285714285714285,
+        "xgb_source_1300": 0.14285714285714285,
+        "xgb_source_weighted_1600": 0.14285714285714285,
+        "xgb_source_interactions_700": 0.14285714285714285
+      },
+      "low_risk_cutoff": true
+    },
+    {
+      "name": "shallow_cutoff",
+      "oof_auc": 0.9495431699209125,
+      "fold_auc": [
+        0.9508158738707652,
+        0.95032514954704,
+        0.9475378083296504
+      ],
+      "weights": {
+        "lgb_weighted_1500": 0.2,
+        "xgb_shallow_1300": 0.2,
+        "xgb_weighted_1300": 0.2,
+        "xgb_source_1300": 0.2,
+        "xgb_source_weighted_1600": 0.2
+      },
+      "low_risk_cutoff": true
+    },
+    {
+      "name": "all",
+      "oof_auc": 0.9494420203286179,
+      "fold_auc": [
+        0.9507037081612303,
+        0.9502593488337713,
+        0.947418194505164
+      ],
+      "weights": {
+        "lgb_stumps_3000": 0.14285714285714285,
+        "lgb_weighted_1500": 0.14285714285714285,
+        "xgb_shallow_1300": 0.14285714285714285,
+        "xgb_weighted_1300": 0.14285714285714285,
+        "xgb_source_1300": 0.14285714285714285,
+        "xgb_source_weighted_1600": 0.14285714285714285,
+        "xgb_source_interactions_700": 0.14285714285714285
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "core_cutoff",
+      "oof_auc": 0.9494364501198299,
+      "fold_auc": [
+        0.9507364809158013,
+        0.950258013382041,
+        0.9473279798464532
+      ],
+      "weights": {
+        "lgb_stumps_3000": 0.25,
+        "lgb_weighted_1500": 0.25,
+        "xgb_shallow_1300": 0.25,
+        "xgb_weighted_1300": 0.25
+      },
+      "low_risk_cutoff": true
+    },
+    {
+      "name": "shallow",
+      "oof_auc": 0.949401505411114,
+      "fold_auc": [
+        0.9506836204501241,
+        0.950179410511085,
+        0.9473924188883894
+      ],
+      "weights": {
+        "lgb_weighted_1500": 0.2,
+        "xgb_shallow_1300": 0.2,
+        "xgb_weighted_1300": 0.2,
+        "xgb_source_1300": 0.2,
+        "xgb_source_weighted_1600": 0.2
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "core",
+      "oof_auc": 0.9492813415576424,
+      "fold_auc": [
+        0.9505916071267138,
+        0.9500986436489745,
+        0.9471676714516338
+      ],
+      "weights": {
+        "lgb_stumps_3000": 0.25,
+        "lgb_weighted_1500": 0.25,
+        "xgb_shallow_1300": 0.25,
+        "xgb_weighted_1300": 0.25
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_weighted_1300",
+      "oof_auc": 0.949134469252222,
+      "fold_auc": [
+        0.9505626108688225,
+        0.9498370436875712,
+        0.9470312351304813
+      ],
+      "weights": {
+        "xgb_weighted_1300": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "source_cutoff",
+      "oof_auc": 0.9490575993998509,
+      "fold_auc": [
+        0.9502747458580734,
+        0.9498617949918926,
+        0.9471598824818559
+      ],
+      "weights": {
+        "xgb_source_1300": 0.3333333333333333,
+        "xgb_source_weighted_1600": 0.3333333333333333,
+        "xgb_source_interactions_700": 0.3333333333333333
+      },
+      "low_risk_cutoff": true
+    },
+    {
+      "name": "xgb_weighted_1900",
+      "oof_auc": 0.9490542429023519,
+      "fold_auc": [
+        0.9503655085064666,
+        0.9497632355078408,
+        0.9470782346411168
+      ],
+      "weights": {
+        "xgb_weighted_1900": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "lgb_weighted_1500",
+      "oof_auc": 0.9490449366916027,
+      "fold_auc": [
+        0.9503490688159902,
+        0.9499240193514435,
+        0.9469020983465354
+      ],
+      "weights": {
+        "lgb_weighted_1500": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_shallow_1300",
+      "oof_auc": 0.9490271547517215,
+      "fold_auc": [
+        0.9503332907334718,
+        0.9498681471274792,
+        0.9468906849537693
+      ],
+      "weights": {
+        "xgb_shallow_1300": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_shallow_2000",
+      "oof_auc": 0.9490147907527169,
+      "fold_auc": [
+        0.9501772910932538,
+        0.9498628822313904,
+        0.9470239102476593
+      ],
+      "weights": {
+        "xgb_shallow_2000": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "lgb_weighted_1000",
+      "oof_auc": 0.9489498964608017,
+      "fold_auc": [
+        0.9503534439935832,
+        0.9498432944406965,
+        0.9466818064941525
+      ],
+      "weights": {
+        "lgb_weighted_1000": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "lgb_stumps_3000",
+      "oof_auc": 0.9489460017816933,
+      "fold_auc": [
+        0.9501710184904602,
+        0.9497737565601511,
+        0.9468792680650562
+      ],
+      "weights": {
+        "lgb_stumps_3000": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "lgb_weighted_2100",
+      "oof_auc": 0.9489395737063708,
+      "fold_auc": [
+        0.950163836067476,
+        0.9498303139897152,
+        0.9468706977511375
+      ],
+      "weights": {
+        "lgb_weighted_2100": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "source",
+      "oof_auc": 0.948906931467152,
+      "fold_auc": [
+        0.950128412511139,
+        0.949713626272816,
+        0.9470045890229192
+      ],
+      "weights": {
+        "xgb_source_1300": 0.3333333333333333,
+        "xgb_source_weighted_1600": 0.3333333333333333,
+        "xgb_source_interactions_700": 0.3333333333333333
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_weighted_800",
+      "oof_auc": 0.9488910758911432,
+      "fold_auc": [
+        0.9504057258800422,
+        0.9496675951394822,
+        0.9466511618972799
+      ],
+      "weights": {
+        "xgb_weighted_800": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_weighted_1600",
+      "oof_auc": 0.9488239617700318,
+      "fold_auc": [
+        0.9499936918259462,
+        0.9495141230689004,
+        0.9470787564111974
+      ],
+      "weights": {
+        "xgb_source_weighted_1600": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_1300",
+      "oof_auc": 0.9487798571947899,
+      "fold_auc": [
+        0.9500564187278695,
+        0.9494850892295794,
+        0.9469006265528744
+      ],
+      "weights": {
+        "xgb_source_1300": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_shallow_850",
+      "oof_auc": 0.948756947380518,
+      "fold_auc": [
+        0.9501601915427929,
+        0.9496402568344264,
+        0.9464908334007657
+      ],
+      "weights": {
+        "xgb_shallow_850": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_2000",
+      "oof_auc": 0.9487306385347256,
+      "fold_auc": [
+        0.9498122233382974,
+        0.9493960736806685,
+        0.947084920639636
+      ],
+      "weights": {
+        "xgb_source_2000": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_weighted_900",
+      "oof_auc": 0.948683004995269,
+      "fold_auc": [
+        0.9501262922193212,
+        0.9493589642039209,
+        0.9466982269569207
+      ],
+      "weights": {
+        "xgb_source_weighted_900": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_interactions_700",
+      "oof_auc": 0.9486417579682105,
+      "fold_auc": [
+        0.9498403639631756,
+        0.9496445603451071,
+        0.9465948334522402
+      ],
+      "weights": {
+        "xgb_source_interactions_700": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_interactions_1200",
+      "oof_auc": 0.9485651241893673,
+      "fold_auc": [
+        0.9497134820650047,
+        0.9494618831338045,
+        0.9466816220829516
+      ],
+      "weights": {
+        "xgb_source_interactions_1200": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_weighted_2300",
+      "oof_auc": 0.9485535727066972,
+      "fold_auc": [
+        0.9496361342389996,
+        0.9491976122689406,
+        0.9469398869109759
+      ],
+      "weights": {
+        "xgb_source_weighted_2300": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "lgb_stumps_1800",
+      "oof_auc": 0.9485085933678437,
+      "fold_auc": [
+        0.9498976896270794,
+        0.9493314336217835,
+        0.9462914001157888
+      ],
+      "weights": {
+        "lgb_stumps_1800": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_850",
+      "oof_auc": 0.9484992248127075,
+      "fold_auc": [
+        0.9499142988709823,
+        0.9492528071531856,
+        0.9464435175069322
+      ],
+      "weights": {
+        "xgb_source_850": 1.0
+      },
+      "low_risk_cutoff": false
+    },
+    {
+      "name": "xgb_source_interactions_1900",
+      "oof_auc": 0.9481989646307604,
+      "fold_auc": [
+        0.949111110305878,
+        0.9491536236426052,
+        0.9464772289232561
+      ],
+      "weights": {
+        "xgb_source_interactions_1900": 1.0
+      },
+      "low_risk_cutoff": false
+    }
+  ],
+  "holdout_auc": 0.9480822244309175,
+  "submission": {
+    "file": "submission_artifacts_v4_tuned.csv",
+    "rows": 299984
+  }
+}

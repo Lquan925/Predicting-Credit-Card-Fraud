@@ -1,0 +1,76 @@
+{
+  "metric": "roc_auc",
+  "split": {
+    "seed": 42,
+    "development_rows": 559968,
+    "holdout_rows": 139992,
+    "folds": 3
+  },
+  "reference": "v3_lgb_no_source",
+  "selected": "v4_blend_with_v3",
+  "selection": {
+    "v3_lgb_no_source": {
+      "oof_auc": 0.9480435465801592,
+      "fold_auc": [
+        0.9495061750335365,
+        0.9484312080575185,
+        0.9462409798210744
+      ],
+      "gain_vs_reference": 0.0,
+      "fold_wins_vs_reference": 0
+    },
+    "v4_shallow": {
+      "oof_auc": 0.9484616272629233,
+      "fold_auc": [
+        0.9497653925071017,
+        0.9490735498519753,
+        0.9465970962038956
+      ],
+      "gain_vs_reference": 0.00041808068276405486,
+      "fold_wins_vs_reference": 3
+    },
+    "v4_interactions": {
+      "oof_auc": 0.9484480802743188,
+      "fold_auc": [
+        0.9500575610285316,
+        0.9488670075588997,
+        0.9465051475555036
+      ],
+      "gain_vs_reference": 0.0004045336941596034,
+      "fold_wins_vs_reference": 3
+    },
+    "v4_blend": {
+      "oof_auc": 0.9485770778030451,
+      "fold_auc": [
+        0.9500330963918588,
+        0.9491041533714711,
+        0.9466589272694161
+      ],
+      "gain_vs_reference": 0.0005335312228859079,
+      "fold_wins_vs_reference": 3
+    },
+    "v4_blend_with_v3": {
+      "oof_auc": 0.948644412071704,
+      "fold_auc": [
+        0.9500947474161119,
+        0.9491538604930103,
+        0.9467420346680018
+      ],
+      "gain_vs_reference": 0.0006008654915448108,
+      "fold_wins_vs_reference": 3
+    }
+  },
+  "weights": {
+    "v3_lgb_no_source": 0.3,
+    "v4_shallow": 0.35,
+    "v4_interactions": 0.35
+  },
+  "holdout_auc": {
+    "v3_lgb_no_source": 0.9481558024947513,
+    "v4_blend_with_v3": 0.9482111942238037
+  },
+  "submission": {
+    "file": "submission_artifacts_v4.csv",
+    "rows": 299984
+  }
+}
